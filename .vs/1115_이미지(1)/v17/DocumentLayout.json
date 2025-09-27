@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Azure \uD074\uB77C\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6765E8FD-DAA8-4E1C-9D71-E4B980AE36E1}|1115_\uC774\uBBF8\uC9C0(1)\\1115_\uC774\uBBF8\uC9C0(1).csproj|e:\\azure \uD074\uB77C\\1115_\uC774\uBBF8\uC9C0(1)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6765E8FD-DAA8-4E1C-9D71-E4B980AE36E1}|1115_\uC774\uBBF8\uC9C0(1)\\1115_\uC774\uBBF8\uC9C0(1).csproj|solutionrelative:1115_\uC774\uBBF8\uC9C0(1)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6765E8FD-DAA8-4E1C-9D71-E4B980AE36E1}|1115_\uC774\uBBF8\uC9C0(1)\\1115_\uC774\uBBF8\uC9C0(1).csproj|e:\\azure \uD074\uB77C\\1115_\uC774\uBBF8\uC9C0(1)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6765E8FD-DAA8-4E1C-9D71-E4B980AE36E1}|1115_\uC774\uBBF8\uC9C0(1)\\1115_\uC774\uBBF8\uC9C0(1).csproj|solutionrelative:1115_\uC774\uBBF8\uC9C0(1)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6765E8FD-DAA8-4E1C-9D71-E4B980AE36E1}|1115_\uC774\uBBF8\uC9C0(1)\\1115_\uC774\uBBF8\uC9C0(1).csproj|E:\\Azure \uD074\uB77C\\1115_\uC774\uBBF8\uC9C0(1)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6765E8FD-DAA8-4E1C-9D71-E4B980AE36E1}|1115_\uC774\uBBF8\uC9C0(1)\\1115_\uC774\uBBF8\uC9C0(1).csproj|solutionrelative:1115_\uC774\uBBF8\uC9C0(1)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6765E8FD-DAA8-4E1C-9D71-E4B980AE36E1}|1115_\uC774\uBBF8\uC9C0(1)\\1115_\uC774\uBBF8\uC9C0(1).csproj|E:\\Azure \uD074\uB77C\\1115_\uC774\uBBF8\uC9C0(1)\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6765E8FD-DAA8-4E1C-9D71-E4B980AE36E1}|1115_\uC774\uBBF8\uC9C0(1)\\1115_\uC774\uBBF8\uC9C0(1).csproj|solutionrelative:1115_\uC774\uBBF8\uC9C0(1)\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Azure \uD074\uB77C\\1115_\uC774\uBBF8\uC9C0(1)\\Program.cs",
+              "RelativeDocumentMoniker": "1115_\uC774\uBBF8\uC9C0(1)\\Program.cs",
+              "ToolTip": "E:\\Azure \uD074\uB77C\\1115_\uC774\uBBF8\uC9C0(1)\\Program.cs",
+              "RelativeToolTip": "1115_\uC774\uBBF8\uC9C0(1)\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T19:23:17.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\Azure \uD074\uB77C\\1115_\uC774\uBBF8\uC9C0(1)\\Form1.cs",
+              "RelativeDocumentMoniker": "1115_\uC774\uBBF8\uC9C0(1)\\Form1.cs",
+              "ToolTip": "E:\\Azure \uD074\uB77C\\1115_\uC774\uBBF8\uC9C0(1)\\Form1.cs [Design]",
+              "RelativeToolTip": "1115_\uC774\uBBF8\uC9C0(1)\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T19:22:57.146Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\Azure \uD074\uB77C\\1115_\uC774\uBBF8\uC9C0(1)\\Form1.cs",
+              "RelativeDocumentMoniker": "1115_\uC774\uBBF8\uC9C0(1)\\Form1.cs",
+              "ToolTip": "E:\\Azure \uD074\uB77C\\1115_\uC774\uBBF8\uC9C0(1)\\Form1.cs",
+              "RelativeToolTip": "1115_\uC774\uBBF8\uC9C0(1)\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T19:22:57.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\Azure \uD074\uB77C\\1115_\uC774\uBBF8\uC9C0(1)\\App.config",
+              "RelativeDocumentMoniker": "1115_\uC774\uBBF8\uC9C0(1)\\App.config",
+              "ToolTip": "E:\\Azure \uD074\uB77C\\1115_\uC774\uBBF8\uC9C0(1)\\App.config",
+              "RelativeToolTip": "1115_\uC774\uBBF8\uC9C0(1)\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-27T19:22:57.386Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

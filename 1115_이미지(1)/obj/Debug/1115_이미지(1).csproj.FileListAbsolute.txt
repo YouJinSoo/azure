@@ -1,0 +1,20 @@
+D:\비트고급\1115_이미지(1)\1115_이미지(1)\bin\Debug\1115_이미지(1).exe.config
+D:\비트고급\1115_이미지(1)\1115_이미지(1)\bin\Debug\1115_이미지(1).exe
+D:\비트고급\1115_이미지(1)\1115_이미지(1)\bin\Debug\1115_이미지(1).pdb
+D:\비트고급\1115_이미지(1)\1115_이미지(1)\obj\Debug\1115_이미지(1).csproj.AssemblyReference.cache
+D:\비트고급\1115_이미지(1)\1115_이미지(1)\obj\Debug\_1115_이미지_1_.Form1.resources
+D:\비트고급\1115_이미지(1)\1115_이미지(1)\obj\Debug\_1115_이미지_1_.Properties.Resources.resources
+D:\비트고급\1115_이미지(1)\1115_이미지(1)\obj\Debug\1115_이미지(1).csproj.GenerateResource.cache
+D:\비트고급\1115_이미지(1)\1115_이미지(1)\obj\Debug\1115_이미지(1).csproj.CoreCompileInputs.cache
+D:\비트고급\1115_이미지(1)\1115_이미지(1)\obj\Debug\1115_이미지(1).exe
+D:\비트고급\1115_이미지(1)\1115_이미지(1)\obj\Debug\1115_이미지(1).pdb
+D:\비트고급\Azure 클라\1115_이미지(1)\bin\Debug\1115_이미지(1).exe.config
+D:\비트고급\Azure 클라\1115_이미지(1)\bin\Debug\1115_이미지(1).exe
+D:\비트고급\Azure 클라\1115_이미지(1)\bin\Debug\1115_이미지(1).pdb
+D:\비트고급\Azure 클라\1115_이미지(1)\obj\Debug\1115_이미지(1).csproj.AssemblyReference.cache
+D:\비트고급\Azure 클라\1115_이미지(1)\obj\Debug\_1115_이미지_1_.Form1.resources
+D:\비트고급\Azure 클라\1115_이미지(1)\obj\Debug\_1115_이미지_1_.Properties.Resources.resources
+D:\비트고급\Azure 클라\1115_이미지(1)\obj\Debug\1115_이미지(1).csproj.GenerateResource.cache
+D:\비트고급\Azure 클라\1115_이미지(1)\obj\Debug\1115_이미지(1).csproj.CoreCompileInputs.cache
+D:\비트고급\Azure 클라\1115_이미지(1)\obj\Debug\1115_이미지(1).exe
+D:\비트고급\Azure 클라\1115_이미지(1)\obj\Debug\1115_이미지(1).pdb
